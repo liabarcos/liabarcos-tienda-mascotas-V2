@@ -1,0 +1,8 @@
+$kind: http-request
+name: New Request
+url: " http://127.0.0.1:8000/api/usuario"
+method: GET
+headers:
+  Accept: application/json
+  Authorization: " Bearer 1|OwcRkrNXBi3u2lCQQiVlwPWS4JrpXbtBnKVLI6av574aa0a6"
+order: 1676236105533897

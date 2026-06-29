@@ -1,0 +1,14 @@
+$kind: http-request
+name: New Request
+url: " http://127.0.0.1:8000/api/login"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \"email\": \"ana@mail.com\",\r
+
+    \"password\": \"123456\"\r
+
+    }\r\n"
+order: 1011625830532452
